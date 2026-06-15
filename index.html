@@ -1,0 +1,322 @@
+Here is your updated, production-ready interactive resume code. It has been built using the clean layout structure from your source files, combining a crisp serif font (**Playfair Display**) for title hierarchies with a neo-grotesque font (**Inter**) for content descriptions, set against a solid slate and teal palette.
+
+Your chosen title—**"Transforming Product Ecosystems through Human-Centric AI Innovation"**—has been integrated, and the role text chips have been adjusted to prevent any text layering overlap.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Margaret Cyphers | Executive CV</title>
+    <!-- Authentic Fonts Extraction: Playfair Display + Inter + JetBrains Mono -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS Script -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            "colors": {
+              "primary": "#000000",
+              "on-surface": "#0b1c30",
+              "on-surface-variant": "#45464d",
+              "outline-variant": "#c6c6cd",
+              "background": "#f8f9ff",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#006a61"
+            },
+            "fontFamily": {
+              "display": ["Playfair Display", "serif"],
+              "body": ["Inter", "sans-serif"],
+              "mono": ["JetBrains Mono", "monospace"]
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9ff;
+            color: #0b1c30;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Strict Baseline Alignment */
+        h1, h2, h3, h4, p, span, li {
+            line-height: 1.5;
+        }
+        @media print {
+            body { background-color: #ffffff; }
+            .no-print { display: none; }
+            .cv-card { max-width: 100% !important; padding: 0 !important; box-shadow: none !important; border: none !important; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body p-4 md:p-12 selection:bg-outline-variant/30">
+
+    <!-- CV Main Container Component (1280px Systemic Layout) -->
+    <main class="cv-card mx-auto max-w-[1280px] bg-surface-container-lowest border border-outline-variant/30 p-6 md:p-16 shadow-[0px_20px_40px_rgba(11,28,48,0.02)] rounded-[2px]">
+        
+        <!-- MODULE HEADER: Elegant Editorial Layout Split -->
+        <header class="grid grid-cols-1 lg:grid-cols-12 gap-8 border-b border-outline-variant/30 pb-10 mb-12">
+            <div class="lg:col-span-8 flex flex-col justify-between">
+                <div>
+                    <!-- Section Label Caps Concept -->
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant border-l-2 border-primary pl-4">Leadership Strategy</span>
+                        <span class="w-6 h-[1px] bg-outline-variant/50"></span>
+                        <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant">Ecosystem Scale</span>
+                    </div>
+                    <!-- Display Serif Header Typo -->
+                    <h1 class="font-display text-[44px] md:text-[56px] font-medium leading-[1.05] tracking-tight text-primary mb-4">Margaret Cyphers</h1>
+                    <!-- Headline Statement -->
+                    <h2 class="font-body text-[18px] md:text-[20px] font-light text-on-surface-variant max-w-2xl leading-relaxed">Transforming Product Ecosystems through Human-Centric AI Innovation</h2>
+                </div>
+            </div>
+            
+            <!-- Metadata Info Container -->
+            <div class="lg:col-span-4 lg:text-right flex flex-col justify-end lg:items-end font-body text-[14px] text-on-surface-variant space-y-1.5 border-t lg:border-t-0 pt-6 lg:pt-0 border-outline-variant/30">
+                <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-primary font-medium">Edwards, Colorado</span>
+                <p class="hover:text-secondary transition-colors duration-200"><a href="tel:9703904545">970-390-4545</a></p>
+                <p class="hover:text-secondary transition-colors duration-200"><a href="mailto:cyphersmargaret@gmail.com">cyphersmargaret@gmail.com</a></p>
+                <p class="font-medium hover:text-secondary transition-colors duration-200"><a href="https://margaretcyphers.com" target="_blank">margaretcyphers.com</a></p>
+            </div>
+        </header>
+
+        <!-- PROFILE RE-NARRATIVE COMPONENT -->
+        <section class="mb-14">
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant mb-4">Executive Profile</h3>
+            <p class="font-body text-[16px] md:text-[18px] text-on-surface-variant font-light leading-relaxed max-w-4xl">
+                Design Executive with over 25 years of experience architecting growth, horizontal system cohesion, and human-centric computing paradigms for global consumer and enterprise digital ecosystems. A predictive leader who identifies long-term technological trajectories at the front-end of advancement, establishes cultures of scalable innovation, and builds the critical cross-functional relationships necessary to land complex ideas directly into core product releases. Expertise in guiding organizations through large-scale paradigm shifts, moving multi-billion-dollar product portfolios out of legacy frameworks and into AI-native, multi-modal, and agentic computing architectures. Proven track rate of driving continuous innovation, orchestrating platform alignment across interconnected product suites, and leading global, 100+ person UX organizations with true operational teeth.
+            </p>
+        </section>
+
+        <!-- CORE FOCUS GRID TIERS -->
+        <section class="border-t border-outline-variant/30 pt-10 mb-14">
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant mb-6">Core Competencies</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 font-body">
+                <div class="p-6 border border-outline-variant/30 bg-background/20 rounded-[2px]">
+                    <h4 class="font-display text-[18px] font-medium text-primary mb-2">Strategic Vision & Execution</h4>
+                    <p class="text-[14px] text-on-surface-variant font-light leading-relaxed">Aligns forward-looking design investments directly with engineering, research, and product execution to land advanced ideas directly into core shipped code.</p>
+                </div>
+                <div class="p-6 border border-outline-variant/30 bg-background/20 rounded-[2px]">
+                    <h4 class="font-display text-[18px] font-medium text-primary mb-2">Front-End Technology Innovation</h4>
+                    <p class="text-[14px] text-on-surface-variant font-light leading-relaxed">Identifies shifting technical trajectories early, defines product strategy, and translates speculative concepts into scalable digital solutions.</p>
+                </div>
+                <div class="p-6 border border-outline-variant/30 bg-background/20 rounded-[2px]">
+                    <h4 class="font-display text-[18px] font-medium text-primary mb-2">AI-Native & Agentic UX Architecture</h4>
+                    <p class="text-[14px] text-on-surface-variant font-light leading-relaxed">Designs conversational-first interaction models, Generative UI, and autonomous agent frameworks that simplify complex machine learning ecosystems.</p>
+                </div>
+                <div class="p-6 border border-outline-variant/30 bg-background/20 rounded-[2px]">
+                    <h4 class="font-display text-[18px] font-medium text-primary mb-2">Ecosystem & Visual Systems Cohesion</h4>
+                    <p class="text-[14px] text-on-surface-variant font-light leading-relaxed">Architects unified UI frameworks and shared design languages across 20+ interconnected surfaces to eliminate tool and data fragmentation.</p>
+                </div>
+                <div class="p-6 border border-outline-variant/30 bg-background/20 rounded-[2px]">
+                    <h4 class="font-display text-[18px] font-medium text-primary mb-2">Cross-Functional Influencing</h4>
+                    <p class="text-[14px] text-on-surface-variant font-light leading-relaxed">Aligns senior C-suite leadership and cross-functional partners around contrarian product strategies and emerging technology guardrails.</p>
+                </div>
+                <div class="p-6 border border-outline-variant/30 bg-background/20 rounded-[2px]">
+                    <h4 class="font-display text-[18px] font-medium text-primary mb-2">Global Team Re-Architecture</h4>
+                    <p class="text-[14px] text-on-surface-variant font-light leading-relaxed">Restructures international design footprints (US, India, China) to transform team cultures from passive request-takers into forward-thinking strategic ideators.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE ARCHITECTURE MODULE -->
+        <section class="border-t border-outline-variant/30 pt-10 mb-14">
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant mb-8">Professional Experience</h3>
+            
+            <div class="space-y-12">
+                <!-- SERVICENOW SYSTEM -->
+                <div>
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-4">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[22px] font-medium tracking-tight text-primary">ServiceNow</h4>
+                            <span class="font-mono text-[10px] bg-background border border-outline-variant/40 px-2 py-0.5 text-on-surface-variant uppercase tracking-widest rounded-[2px]">NYSE: NOW</span>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">VP of Design</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">Jul 2024 – Present</span>
+                    </div>
+                    
+                    <p class="font-body text-[15px] italic text-on-surface-variant mb-4 max-w-4xl font-light leading-relaxed">
+                        Lead the design strategy for AI-native transformation and intelligent workflows across Employee Experience and Core Business Platforms. Formulate the long-term vision for product innovation, navigating legacy organizational complexity to replace tactical UI models with predictive platform experiences. Directly support the platform's performance velocity, contributing to a ~19% YoY subscription revenue growth trajectory.
+                    </p>
+                    
+                    <ul class="font-body text-[15px] leading-relaxed text-on-surface-variant font-light space-y-3 pl-5 list-disc marker:text-primary">
+                        <li><strong class="font-medium text-primary">Definitive Architectural Influence:</strong> Influenced and re-engineered the underlying foundational UI framework that ServiceNow's core product ecosystem is built upon, setting the technical and aesthetic standards for future application development.</li>
+                        <li><strong class="font-medium text-primary">Pivoted the Strategic AI Narrative:</strong> Championed and won a high-stakes, contrarian product pivot away from a strictly "chat-only" text bot model—originally mandated by the highest executive levels of the company—to a highly successful "chat-first, but not chat-only" platform paradigm.</li>
+                        <li><strong class="font-medium text-primary">Next-Generation Workforce Portal:</strong> Orchestrated the strategic sunsetting of the traditional flat enterprise intranet, replacing it with <span class="font-display italic text-primary font-normal">EmployeeWorks</span>—an intent-driven, conversational-first digital front door that balances reactive chat with proactive, personified data components across 25M+ active users.</li>
+                        <li><strong class="font-medium text-primary">Delivered 90% Autonomous Resolution:</strong> Implemented autonomous agent case management (Otto) for simplified ticketing workflows, driving a 90% resolution and deflection rate that radically optimized corporate back-office efficiency.</li>
+                        <li><strong class="font-medium text-primary">Cross-Functional Platform Integration:</strong> Unified disparate back-office segments (HR, Finance, Procurement, Legal, Facilities) into a single AI-powered platform to eliminate manual operational silos. Compressed complex end-to-end contract lifecycles from weeks to hours.</li>
+                        <li><strong class="font-medium text-primary">Global Team Re-Architecture:</strong> Restructured the US and India design footprint, upskilling the organization to think around technology corners and intentionally code/design beyond current system limitations to actively inform engineering roadmaps.</li>
+                    </ul>
+                </div>
+
+                <!-- PLAY STORE SYSTEM -->
+                <div class="border-t border-outline-variant/20 pt-10">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-4">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[22px] font-medium tracking-tight text-primary">Google</h4>
+                            <span class="font-mono text-[10px] bg-background border border-outline-variant/40 px-2 py-0.5 text-on-surface-variant uppercase tracking-widest rounded-[2px]">NYSE: GOOG</span>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">Director of UX, Google Play</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">Jun 2022 – Jul 24</span>
+                    </div>
+                    
+                    <p class="font-body text-[15px] italic text-on-surface-variant mb-4 max-w-4xl font-light leading-relaxed">
+                        Commanded a 100+ person horizontal UX organization encompassing Play AI, Core Store, Search, Distribution, Device Ecosystems, Ads, and Global Design Systems. Partnered directly with product GMs and engineering teams to embed high-craft design strategy at the core of an ecosystem capturing roughly 75% of all global mobile app installs annually.
+                    </p>
+                    
+                    <ul class="font-body text-[15px] leading-relaxed text-on-surface-variant font-light space-y-3 pl-5 list-disc marker:text-primary">
+                        <li><strong class="font-medium text-primary">Unrivaled Mobile & Ecosystem Scale:</strong> Directed user experience design, platform layout, and ecosystem alignment across diverse device topologies, orchestrating experiences for an ecosystem driving <span class="font-medium text-primary">117B annual app downloads</span> across mobile, XR, Wear OS, Android Auto, foldables, and large screen surfaces.</li>
+                        <li><strong class="font-medium text-primary">Core Store AI & Discovery Consolidation:</strong> Led the strategic integration of Design Strategy, Design Systems, and the Creative Shop into the core horizontal infrastructure, successfully scaling discovery and distribution models across the entire ecosystem.</li>
+                    </ul>
+                </div>
+
+                <!-- WORKSPACE SYSTEM LAYER -->
+                <div class="border-t border-outline-variant/20 pt-10 page-break">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-4">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[22px] font-medium tracking-tight text-primary">Google</h4>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">Director of UX & Creative Director, Workspace</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">Jan 2018 – June 2022</span>
+                    </div>
+                    
+                    <p class="font-body text-[15px] italic text-on-surface-variant mb-4 max-w-4xl font-light leading-relaxed">
+                        Led a 100-person multi-disciplinary design and research team defining the user experience for consumer and enterprise brands used by billions globally.
+                    </p>
+                    
+                    <ul class="font-body text-[15px] leading-relaxed text-on-surface-variant font-light space-y-3 pl-5 list-disc marker:text-primary">
+                        <li><strong class="font-medium text-primary">Scalable Core Product Innovation:</strong> Spearheaded multi-product innovation at the front-end of technological shifts. Pioneered early AI and XR feature sets—including foundational work leading to tools that saved users over 2 billion keystrokes weekly via Smart Compose—and directly aligned them with core engineering teams to land advanced capabilities straight into Gmail, Docs, Meet, Drive, and Chat.</li>
+                        <li><strong class="font-medium text-primary">Historic Multi-Product Rebrand to 3.0B+ Users:</strong> Orchestrated one of the largest visual rebranding and design alignment efforts in Google's history, driving end-to-end design language, visual systems cohesion, and product strategy to scale Google Workspace to over <span class="font-medium text-primary">3.0B monthly active users</span> and 10M paying business customers.</li>
+                    </ul>
+                </div>
+
+                <!-- DRIVE SYSTEM LAYER -->
+                <div class="border-t border-outline-variant/20 pt-10">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-4">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[22px] font-medium tracking-tight text-primary">Google</h4>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">Director of UX, Google Drive</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">Jan 2016 – May 2018</span>
+                    </div>
+                    
+                    <p class="font-body text-[15px] italic text-on-surface-variant mb-4 max-w-4xl font-light leading-relaxed">
+                        Established a specialized UX footprint from scratch, leveraging machine learning and early contextual design concepts to transform storage into an enterprise intelligence workspace.
+                    </p>
+                    
+                    <ul class="font-body text-[15px] leading-relaxed text-on-surface-variant font-light space-y-3 pl-5 list-disc marker:text-primary">
+                        <li><strong class="font-medium text-primary">2.0B+ User Paradigm Pivot:</strong> Drove the user experience pivot from consumer storage to enterprise utility, propelling Google Drive into Gartner's EFSS Magic Quadrant, securing a 47% share of the cloud storage segment, and scaling adoption past <span class="font-medium text-primary">2.0B active users</span>.</li>
+                    </ul>
+                </div>
+
+                <!-- ACTIVE REGION LAYER -->
+                <div class="group border-t border-outline-variant/20 pt-10">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-2">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[20px] font-medium tracking-tight text-primary">ACTIVE Network</h4>
+                            <span class="font-mono text-[10px] bg-background border border-outline-variant/40 px-2 py-0.5 text-on-surface-variant uppercase tracking-widest rounded-[2px]">Former NYSE: ACTV</span>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">Senior Global UX & Creative Director</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">Nov 2011 – Jan 2016</span>
+                    </div>
+                    <p class="font-body text-[15px] text-on-surface-variant font-light leading-relaxed max-w-4xl">
+                        Directed a distributed global design team across 7 international locations through high-velocity business phases, including pre-IPO preparation, public performance, and private equity buyout transitions. Built the company's first operational UX division located on-site in China.
+                    </p>
+                </div>
+
+                <!-- RTP CORE LAYER -->
+                <div class="group border-t border-outline-variant/20 pt-6">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-2">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[20px] font-medium tracking-tight text-primary">RTP Interactive</h4>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">Creative Director</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">2008 – 2011</span>
+                    </div>
+                    <p class="font-body text-[15px] text-on-surface-variant font-light leading-relaxed max-w-4xl">
+                        Led multi-disciplinary design and front-end engineering branches creating award-winning mobile and cross-platform applications for luxury resort ecosystems. Successfully managed the organizational transition and team integration following a strategic corporate acquisition by ACTIVE Network.
+                    </p>
+                </div>
+
+                <!-- STUDIO ONE CELL -->
+                <div class="group border-t border-outline-variant/20 pt-6">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-2">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <h4 class="font-display text-[20px] font-medium tracking-tight text-primary">Studio One</h4>
+                            <span class="font-mono text-[10px] border border-primary text-primary font-medium px-2 py-0.5 uppercase tracking-widest rounded-[2px]">Creative Director & Owner</span>
+                        </div>
+                        <span class="font-mono text-[12px] text-on-surface-variant font-medium">2001 – 2008</span>
+                    </div>
+                    <p class="font-body text-[15px] text-on-surface-variant font-light leading-relaxed max-w-4xl">
+                        Founded and built a digital design studio focused on crafting transformative brand experiences across cross-platform applications. Partnered with tier-one organizations and leading agencies to execute high-impact design frameworks and creative strategies for accounts including Spike TV, Dairy Queen, Vail Resorts, Hewlett Packard, Grainger, and National Jewish Hospitals.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPRESSED TAIL SECTION -->
+        <section class="border-t border-outline-variant/30 pt-10 mb-14">
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant mb-4">Additional Foundational Experience</h3>
+            <p class="font-body text-[14px] leading-relaxed text-on-surface-variant font-light italic">
+                Additional foundational creative direction and art direction experience at Agency.com and McCann (formerly Campbell Mithun Esty) available upon request.
+            </p>
+        </section>
+
+        <!-- EDUCATION CADENCE MODULE -->
+        <section class="border-t border-outline-variant/30 pt-10 mb-14">
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant mb-6">Education & Credentials</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 font-body text-[14px]">
+                <div class="border-l-2 border-primary pl-4 py-0.5">
+                    <p class="font-mono text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Stanford Graduate School of Business</p>
+                    <p class="font-display text-[16px] font-medium text-primary">Executive Education, Design Thinking</p>
+                </div>
+                <div class="border-l-2 border-primary pl-4 py-0.5">
+                    <p class="font-mono text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">University of Washington Foster School</p>
+                    <p class="font-display text-[16px] font-medium text-primary">Women Board of Directors / Board Leadership Program</p>
+                </div>
+                <div class="border-l-2 border-primary pl-4 py-0.5">
+                    <p class="font-mono text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">University of Minnesota College of Design</p>
+                    <p class="font-display text-[16px] font-medium text-primary">B.S., Applied Design</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PUBLICATIONS & SPEECHES COMPONENT -->
+        <section class="border-t border-outline-variant/30 pt-10">
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.2em] text-on-surface-variant mb-6">Honors & Thought Leadership</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 font-body text-[15px] leading-relaxed">
+                <div class="lg:col-span-6 space-y-2">
+                    <h4 class="font-mono text-[10px] uppercase tracking-[0.2em] text-primary font-semibold">Industry Features & Published Works</h4>
+                    <p class="text-on-surface-variant font-light">
+                        Author of numerous published works and profiles featured in <span class="font-medium text-primary">Communication Arts, Creative Review, AIGA</span>, *Fast Company, TechCrunch, The Verge, Design Week*, and *Google Design*. Design excellence honors received from *Communication Arts*, *Art Directors Club*, *Addys*, *WebAwards*, and *Google Design*.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 space-y-2">
+                    <h4 class="font-mono text-[10px] uppercase tracking-[0.2em] text-primary font-semibold">Keynotes & Presentations</h4>
+                    <p class="text-on-surface-variant font-light">
+                        Invited Keynote Speaker at <span class="font-medium text-primary">Forrester CX</span>; Featured Presenter at <span class="font-medium text-primary">Creative Mornings</span>, Google UX University (*Design Intuition*), Seattle Interactive Conference, and Savannah College of Art & Design. Panelist at Wolff Olins and the University of Colorado Leeds School of Business (Design Leadership).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Visual Floating Print Button Utility Layer (no-print) -->
+    <div class="no-print fixed bottom-6 right-6 z-50">
+        <button onclick="window.print()" class="font-mono text-[11px] bg-primary hover:bg-on-surface-variant text-surface-container-lowest font-medium uppercase tracking-[0.2em] px-6 py-4 transition-all duration-300 rounded-[2px] shadow-lg">
+            Print / Save PDF
+        </button>
+    </div>
+
+</body>
+</html>
+
+```
